@@ -1,0 +1,36 @@
+data:
+  n_days: 365
+  seed: 42
+  output_csv: "data/retail_daily_sales.csv"
+
+features:
+  target_col: "units_sold"
+  date_col: "date"
+  sku_col: "sku"
+  lags: [1, 7, 14]
+  rolling_windows: [7, 14]
+  num_cols:
+    - "day_of_week"
+    - "day_of_year"
+    - "is_weekend"
+    - "is_promo"
+    - "unit_price"
+    - "lag_1"
+    - "lag_7"
+    - "lag_14"
+    - "roll_mean_7"
+    - "roll_std_7"
+    - "roll_mean_14"
+  cat_cols:
+    - "sku"
+    - "category"
+
+model:
+  test_days: 30
+  n_splits: 4
+  random_state: 42
+  max_iter: 120
+
+outputs:
+  predictions_csv: "outputs/test_predictions.csv"
+  chart_path: "outputs/forecast_vs_actual.png"
