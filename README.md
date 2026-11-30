@@ -11,3 +11,8 @@ An end-to-end, leakage-safe **Python & Scikit-Learn** time-series forecasting pi
 ```bash
 pip install -r requirements.txt
 python run_pipeline.py
+
+## Forecast Visualization
+![Actual vs Forecasted Daily Demand](outputs/forecast_vs_actual.png)
+## Forecast Visualization
+![Actual vs Forecasted Daily Demand](outputs/forecast_vs_actual.png)
